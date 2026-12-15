@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "id": "toronto",
+  "name": "Toronto",
+  "title": "Living Toronto",
+  "region": "Toronto",
+  "description": "A living 3D Toronto running on real open data: TTC vehicles, planes, ships on Lake Ontario and the weather, live.",
+  "tz": "America/Toronto",
+  "center": {
+    "lat": 43.65,
+    "lon": -79.38
+  },
+  "bounds": {
+    "south": 43.5241,
+    "west": -79.68,
+    "north": 43.7759,
+    "east": -79.2062
+  },
+  "air": {
+    "lat": 43.68,
+    "lon": -79.63,
+    "nm": 40
+  },
+  "airport": {
+    "icao": "CYYZ",
+    "iata": "YYZ",
+    "name": "Toronto Pearson",
+    "lat": 43.6759,
+    "lon": -79.6294,
+    "groundM": 173,
+    "geoidM": -36,
+    "runways": [
+      [
+        "05",
+        43.67417,
+        -79.66408,
+        "23",
+        43.695161,
+        -79.633597
+      ],
+      [
+        "06L",
+        43.661049,
+        -79.623428,
+        "24R",
+        43.679373,
+        -79.596845
+      ],
+      [
+        "06R",
+        43.65829849243164,
+        -79.6219253540039,
+        "24L",
+        43.675289154052734,
+        -79.59723663330078
+      ],
+      [
+        "15L",
+        43.692818,
+        -79.643306,
+        "33R",
+        43.670805,
+        -79.614553
+      ],
+      [
+        "15R",
+        43.686077,
+        -79.652704,
+        "33L",
+        43.667989,
+        -79.629087
+      ]
+    ]
+  },
+  "view": {
+    "open": {
+      "x": 0,
+      "z": 600,
+      "dist": 5200,
+      "az": 20,
+      "tilt": 30
+    },
+    "openPhone": {
+      "x": 0,
+      "z": 600,
+      "dist": 6800,
+      "az": 20,
+      "tilt": 32
+    }
+  },
+  "places": [
+    [
+      "Centre",
+      {
+        "x": 0,
+        "z": 0,
+        "dist": 4500,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Whole city",
+      {
+        "x": 0,
+        "z": 0,
+        "dist": 30800,
+        "az": 0,
+        "tilt": 50
+      }
+    ]
+  ],
+  "text": {
+    "standing": "An independent experiment. Not affiliated with or endorsed by any data provider. Not for navigation, safety or travel decisions."
+  },
+  "units": "metric"
+}
