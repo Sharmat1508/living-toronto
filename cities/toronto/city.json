@@ -113,5 +113,13 @@
   "text": {
     "standing": "An independent experiment. Not affiliated with or endorsed by any data provider. Not for navigation, safety or travel decisions."
   },
-  "units": "metric"
+  "units": "metric",
+  "transit": [
+    {
+      "id": "ttc",
+      "name": "TTC",
+      "vehicles": "https://gtfsrt.ttc.ca/vehicles/position?format=binary",
+      "gtfs": "http://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip"
+    }
+  ]
 }

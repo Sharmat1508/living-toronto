@@ -1,4 +1,6 @@
 {
   "osm": "https://download.geofabrik.de/north-america/canada/ontario/ontario-latest.osm.pbf",
-  "gtfs": []
+  "gtfs": [
+    "http://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip"
+  ]
 }
