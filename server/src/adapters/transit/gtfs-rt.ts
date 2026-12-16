@@ -32,7 +32,7 @@ export default (CITY.transit ?? []).map((f) => {
       const d = vehiclePositions(await ctx.buffer(f.vehicles, { timeoutMs: 12e3 })), now = Date.now();
       if (f.gtfs && (!routes || now - routes.at > 24 * 3600e3)) {
         // a failed download keeps yesterday's names and is tried again in an hour
-        const r = await ctx.buffer(f.gtfs, { timeoutMs: 60e3 }).then(gtfsRoutes).catch(() => undefined);
+        const r = await ctx.buffer(f.gtfs, { timeoutMs: 60e3, maxBytes: 250e6 }).then(gtfsRoutes).catch(() => undefined);
         routes = r ? { at: now, r } : { at: now - 23 * 3600e3, r: routes?.r ?? {} };
       }
       const out: Entity[] = [];
