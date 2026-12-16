@@ -47,5 +47,29 @@
     "limitations": "Platforms are grouped by name within 600 m, so a station whose platforms carry different names shows twice. No departures: the TTC publishes no subway predictions in GTFS-realtime.",
     "adapter": "cities/toronto/adapters/transit/ttc-stations.ts",
     "activation": "node cities/toronto/tools/make-stations.mjs /tmp/ttc"
+  },
+  {
+    "id": "bikeshare-toronto",
+    "name": "Bike Share Toronto docks",
+    "provider": "Toronto Parking Authority (Bike Share Toronto), feed run by PBSC",
+    "category": "transit",
+    "docs": "https://bikesharetoronto.com/system-data/",
+    "endpoint": "https://toronto.publicbikesystem.net/customer/gbfs/v3.0/station_status",
+    "dataType": "GBFS 3.0 (station_information, station_status, vehicle_types)",
+    "coverage": "About 1,080 docks across Toronto",
+    "auth": "none",
+    "pricing": "free",
+    "rateLimit": "not published; polled every 60 s",
+    "updateFrequency": "seconds",
+    "observedLatency": "under a minute",
+    "license": "Bike Share Toronto open data terms (re-read before going public)",
+    "class": "live",
+    "status": "integrated",
+    "tested": {
+      "at": "2026-12-16",
+      "result": "HTTP 200; 1,084 stations, version 3.0; names are lists by language, counts are num_vehicles_available, e-bike types read from vehicle_types"
+    },
+    "limitations": "Virtual stations are skipped. Scooters at a dock count as vehicles.",
+    "adapter": "cities/toronto/adapters/transit/bikeshare-toronto.ts"
   }
 ]
