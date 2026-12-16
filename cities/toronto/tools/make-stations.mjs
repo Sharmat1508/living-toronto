@@ -81,7 +81,8 @@ const order = (a, b) => (+lines[a].short || 99) - (+lines[b].short || 99);
 const stations = groups.map((g) => {
   const lat = g.pts.reduce((a, p) => a + p.lat, 0) / g.pts.length, lon = g.pts.reduce((a, p) => a + p.lon, 0) / g.pts.length;
   const accessible = g.wheel.includes('1') ? true : g.wheel.length && g.wheel.every((w) => w === '2') ? false : undefined;
-  return { id: g.ids.sort()[0], name: g.name, lat: +lat.toFixed(6), lon: +lon.toFixed(6), lines: [...g.lines].sort(order), accessible };
+  const stops = [...new Set(g.ids)].sort();
+  return { id: stops[0], name: g.name, lat: +lat.toFixed(6), lon: +lon.toFixed(6), lines: [...g.lines].sort(order), accessible, stops };
 }).sort((a, b) => order(a.lines[0], b.lines[0]) || a.name.localeCompare(b.name));
 
 writeFileSync(out, JSON.stringify({ generated: new Date().toISOString().slice(0, 10), source: 'TTC Routes and Schedules (City of Toronto Open Data)', lines, stations }, null, 1) + '\n');

@@ -71,5 +71,123 @@
     },
     "limitations": "Virtual stations are skipped. Scooters at a dock count as vehicles.",
     "adapter": "cities/toronto/adapters/transit/bikeshare-toronto.ts"
+  },
+  {
+    "auth": "none",
+    "pricing": "free",
+    "status": "integrated",
+    "class": "live",
+    "id": "eccc-alerts",
+    "name": "Environment Canada weather alerts",
+    "provider": "Environment and Climate Change Canada (MSC GeoMet OGC API)",
+    "category": "weather",
+    "docs": "https://api.weather.gc.ca/",
+    "endpoint": "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-79.70,43.55,-79.10,43.88",
+    "dataType": "OGC API Features, GeoJSON polygons",
+    "coverage": "Forecast zones over Toronto",
+    "rateLimit": "not published; polled every 2 min",
+    "updateFrequency": "as issued",
+    "observedLatency": "minutes",
+    "license": "Environment and Climate Change Canada Data Servers End-use Licence",
+    "tested": {
+      "at": "2026-12-16",
+      "result": "HTTP 200; 105 alerts Canada-wide with status issued/continued/ended, warning/statement types and yellow/orange risk colours; none over Toronto at the time"
+    },
+    "limitations": "One alert repeats per forecast zone; duplicates are merged by name and end time.",
+    "adapter": "cities/toronto/adapters/env/eccc.ts"
+  },
+  {
+    "auth": "none",
+    "pricing": "free",
+    "status": "integrated",
+    "class": "live",
+    "id": "eccc-aqhi",
+    "name": "Air Quality Health Index",
+    "provider": "Environment and Climate Change Canada",
+    "category": "weather",
+    "docs": "https://api.weather.gc.ca/collections/aqhi-observations-realtime",
+    "endpoint": "https://api.weather.gc.ca/collections/aqhi-observations-realtime/items?f=json&latest=true&bbox=-79.70,43.55,-79.10,43.88",
+    "dataType": "OGC API Features, hourly observations",
+    "coverage": "Toronto Downtown, East, North, West",
+    "rateLimit": "not published; polled every 15 min",
+    "updateFrequency": "hourly",
+    "observedLatency": "up to an hour",
+    "license": "Environment and Climate Change Canada Data Servers End-use Licence",
+    "tested": {
+      "at": "2026-12-16",
+      "result": "HTTP 200; Toronto Downtown AQHI 2.34 and Toronto North 2.16 at 10:00 EST"
+    },
+    "adapter": "cities/toronto/adapters/env/eccc.ts"
+  },
+  {
+    "auth": "none",
+    "pricing": "free",
+    "status": "integrated",
+    "class": "live",
+    "id": "ttc-alerts",
+    "name": "TTC service alerts",
+    "provider": "Toronto Transit Commission",
+    "category": "transit",
+    "docs": "https://gtfsrt.ttc.ca/",
+    "endpoint": "https://gtfsrt.ttc.ca/alerts/all?format=binary",
+    "dataType": "GTFS-realtime Alerts",
+    "coverage": "Subway, streetcar and bus",
+    "rateLimit": "not published; polled every 60 s",
+    "updateFrequency": "as issued",
+    "observedLatency": "minutes",
+    "license": "Open Government Licence – Toronto (re-read before going public)",
+    "tested": {
+      "at": "2026-12-16",
+      "result": "HTTP 200; alerts with active periods, route and stop ids, cause, effect and English header text, e.g. limited Line 1 service between Pioneer Village and Sheppard West"
+    },
+    "limitations": "Stop-level placement needs stations.json built with platform ids; otherwise alerts are line-wide.",
+    "adapter": "cities/toronto/adapters/transit/ttc-alerts.ts"
+  },
+  {
+    "auth": "none",
+    "pricing": "free",
+    "status": "integrated",
+    "class": "live",
+    "id": "road-restrictions",
+    "name": "Toronto road closures and high-impact work zones",
+    "provider": "City of Toronto Transportation Services",
+    "category": "roads",
+    "docs": "https://open.toronto.ca/dataset/road-restrictions/",
+    "endpoint": "https://secure.toronto.ca/opendata/cart/road_restrictions/v3?format=json",
+    "dataType": "JSON with polylines",
+    "coverage": "City of Toronto",
+    "rateLimit": "not published; polled every 5 min",
+    "updateFrequency": "continuous",
+    "observedLatency": "minutes",
+    "license": "Open Government Licence – Toronto",
+    "tested": {
+      "at": "2026-12-16",
+      "result": "HTTP 200; 1,943 records, 1,655 in force: 198 closures and 336 high-impact construction zones kept, 1,071 low-impact lane restrictions left out"
+    },
+    "limitations": "Planned work only; unplanned incidents are not in this feed.",
+    "adapter": "cities/toronto/adapters/roads/road-restrictions.ts"
+  },
+  {
+    "auth": "none",
+    "pricing": "free",
+    "status": "integrated",
+    "class": "live",
+    "id": "lake-level",
+    "name": "Lake Ontario level at Toronto Harbour",
+    "provider": "Fisheries and Oceans Canada (Canadian Hydrographic Service)",
+    "category": "water",
+    "docs": "https://api-iwls.dfo-mpo.gc.ca/swagger-ui/index.html",
+    "endpoint": "https://api-iwls.dfo-mpo.gc.ca/api/v1/stations/{id}/data?time-series-code=wlo",
+    "dataType": "JSON water level observations every 3 minutes",
+    "coverage": "Station 13320, Toronto",
+    "rateLimit": "not published; polled every 6 min",
+    "updateFrequency": "3 minutes",
+    "observedLatency": "a few minutes",
+    "license": "Open Government Licence – Canada",
+    "tested": {
+      "at": "2026-12-16",
+      "result": "HTTP 200; 119 readings in 6 hours, 0.459 m above chart datum (74.66 m) at 16:27 UTC"
+    },
+    "adapter": "cities/toronto/adapters/env/lake-level.ts"
   }
 ]

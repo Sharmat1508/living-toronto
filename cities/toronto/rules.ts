@@ -43,4 +43,23 @@ export const RULES: Rule[] = [
     const crowd = knot(full, 900);
     if (crowd.length >= 6) c.emit({ id: 'ttc-crowd', kind: 'transit', text: `${crowd.length} crowded TTC vehicles within 900 m of each other near ${crowd[0].props.routeName ? `route ${crowd[0].props.routeName}` : 'downtown'}.`, certainty: 'observed', ...mid(crowd), weight: 0.46, evidence: crowd.slice(0, 4) });
   } },
+  { id: 'lake', run(c) {
+    const g = c.entities('gauge').find((e) => e.source === 'lake-level'); if (!g) return;
+    const ch = Number(g.props.changeCmPerHour) || 0, at = { lat: g.lat, lon: g.lon };
+    if (Math.abs(ch) >= 5) c.emit({ id: 'lake-jump', kind: 'harbor', text: `Toronto Harbour ${ch > 0 ? 'rose' : 'fell'} ${Math.abs(ch)} cm in the past hour, likely wind pushing the lake or a seiche.`, certainty: 'inferred', ...at, weight: 0.55, evidence: [g] });
+    else c.emit({ id: 'lake', kind: 'harbor', text: `Lake Ontario stands at ${Number(g.props.levelM).toFixed(2)} m above sea level at Toronto Harbour, ${g.props.trend}.`, certainty: 'observed', ...at, weight: 0.2, evidence: [g] });
+  } },
+  { id: 'air', run(c) {
+    const s = c.entities('sensor').filter((e) => e.source === 'eccc-aqhi' && c.now - e.t < 3 * 3600e3); if (!s.length) return;
+    const v = s.map((e) => Number(e.props.aqhi)), hi = Math.max(...v), lo = Math.min(...v), worst = s[v.indexOf(hi)];
+    const risk = String(worst.props.risk), range = Math.round(lo) === Math.round(hi) ? `${Math.round(hi)}` : `${Math.round(lo)} to ${Math.round(hi)}`;
+    c.emit({ id: 'aqhi-' + risk, kind: 'weather', text: risk === 'low' ? `Air quality is low risk across Toronto (AQHI ${range}).` : `Air quality is ${risk} risk at ${worst.props.station} (AQHI ${Math.round(hi)}).`, certainty: 'observed', lat: worst.lat, lon: worst.lon, weight: risk === 'low' ? 0.22 : risk === 'moderate' ? 0.45 : 0.8, evidence: [worst] });
+  } },
+  { id: 'roads', run(c) {
+    const closed = c.events('road-closure').filter((e) => e.source === 'road-restrictions' && e.lat != null), work = c.events('construction').filter((e) => e.source === 'road-restrictions');
+    if (closed.length + work.length < 10) return;
+    c.emit({ id: 'roads-now', kind: 'streets', text: `${closed.length} Toronto streets are closed and ${work.length} high-impact work zones are in force right now.`, certainty: 'observed', ...DOWNTOWN, weight: 0.3, sources: ['road-restrictions'] });
+    const k = knot(closed.map((e) => ({ ...e, lat: e.lat!, lon: e.lon! })), 1200);
+    if (k.length >= 4) c.emit({ id: 'roads-knot', kind: 'streets', text: `${k.length} road closures within a few blocks of each other around ${String(k[0].props.road ?? 'one area')}.`, certainty: 'observed', ...mid(k), weight: 0.42, evidence: k.slice(0, 4) });
+  } },
 ];
