@@ -14,6 +14,15 @@ function path(s: unknown): [number, number][] | undefined {
   try { const a = JSON.parse(s.trim().startsWith('[[') ? s : `[${s}]`) as [number, number][]; return a.length > 1 ? a.map(([x, y]) => [y, x]) : undefined; } catch { return undefined; }
 }
 
+/** Quiet streets stay on the map without crowding City activity: only arterials and expressways are notable. */
+function rank(cls: string, closed: boolean, both: boolean): 0 | 1 | 2 {
+  const big = /Expressway|Major Arterial/i.test(cls), mid = /Minor Arterial|Collector/i.test(cls);
+  if (closed) return big && both ? 2 : big || (mid && both) ? 1 : 0;
+  return /^Expressway$/i.test(cls) ? 1 : 0; // work zones are everywhere on arterials; only an expressway one is news
+}
+/** "Sussex Ave 18 m West of Spadina Ave to Sussex Mews" reads better than the City's cut-down from/to fields. */
+const where = (s: unknown) => String(s ?? '').replace(/\s+/g, ' ').trim() || undefined;
+
 export default defineAdapter({
   id: 'road-restrictions',
   intervalMs: 5 * 60e3,
@@ -29,9 +38,9 @@ export default defineAdapter({
       const both = r.directionsAffected === 'BOTH_DIRECTIONS', p = path(r.geoPolyline);
       ev.push({
         id: 'road-restrictions:' + r.id, kind: closed ? 'road-closure' : 'construction', source: 'road-restrictions',
-        title: `${r.road}: ${closed ? (both ? 'closed' : 'closed one way') : 'lanes restricted'}${r.fromRoad && r.toRoad && r.fromRoad !== r.toRoad ? ` between ${r.fromRoad} and ${r.toRoad}` : ''}`,
-        detail: plain(String(r.description ?? '').replace(/^Toronto-TMC:\s*/, ''), 500) || undefined, lat, lon, place: r.name,
-        t: Number(r.lastUpdated) || now, start, end, severity: closed && (both || r.currImpact === 'High') ? (r.roadClass && /Arterial|Expressway/.test(r.roadClass) ? 2 : 1) : 1,
+        title: `${r.road} ${closed ? (both ? 'closed' : 'closed one way') : 'narrowed for work'}`,
+        detail: plain(String(r.description ?? '').replace(/^Toronto-TMC:\s*/, ''), 500) || undefined, lat, lon, place: where(r.name),
+        t: Number(r.lastUpdated) || now, start, end, severity: rank(String(r.roadClass ?? ''), closed, both),
         basis: r.planned ? 'scheduled' : 'observed', url: r.URL || MAP, expires: end,
         props: { road: r.road, district: r.district, roadClass: r.roadClass, hours: r.scheduleEveryday ?? r.workPeriod, impact: r.currImpact, contractor: r.contractor || undefined, ...(p ? { path: p } : {}) },
       });
