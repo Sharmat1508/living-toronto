@@ -1,0 +1,51 @@
+[
+  {
+    "id": "transit-ttc",
+    "name": "TTC buses and streetcars",
+    "provider": "Toronto Transit Commission",
+    "category": "transit",
+    "docs": "https://gtfsrt.ttc.ca/",
+    "endpoint": "https://gtfsrt.ttc.ca/vehicles/position?format=binary",
+    "dataType": "GTFS-realtime vehicle positions",
+    "coverage": "City of Toronto",
+    "auth": "none",
+    "pricing": "free",
+    "rateLimit": "not published; polled every 15 s",
+    "updateFrequency": "seconds",
+    "observedLatency": "positions 1 to 2 minutes old",
+    "license": "Open Government Licence – Toronto (re-read before going public)",
+    "class": "live",
+    "status": "integrated",
+    "tested": {
+      "at": "2026-12-15",
+      "result": "HTTP 200, 104 kB of protobuf; 1,332 buses and 168 streetcars with route names and colours from the static GTFS (50 MB, needs maxBytes above the 30 MB default)"
+    },
+    "limitations": "Subway trains are not in the feed. Vehicles out of service carry no route.",
+    "adapter": "server/src/adapters/transit/gtfs-rt.ts"
+  },
+  {
+    "id": "ttc-stations",
+    "name": "TTC subway and LRT stations",
+    "provider": "Toronto Transit Commission, via City of Toronto Open Data",
+    "category": "transit",
+    "docs": "https://open.toronto.ca/dataset/ttc-routes-and-schedules/",
+    "endpoint": "http://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip",
+    "dataType": "GTFS schedule (stops, trips, stop_times), reduced to stations.json",
+    "coverage": "TTC Lines 1 to 6",
+    "auth": "none",
+    "pricing": "free",
+    "rateLimit": "n/a: built offline",
+    "updateFrequency": "schedule updated every few weeks; stations.json rebuilt by hand",
+    "observedLatency": null,
+    "license": "Open Government Licence – Toronto (re-read before going public)",
+    "class": "static",
+    "status": "integrated",
+    "tested": {
+      "at": "2026-12-15",
+      "result": "Built from the TTC schedule of 2026-12-08: 244 platform stops on Lines 1, 2 and 4, plus the LRT stops of Lines 5 and 6, grouped into stations by name and distance"
+    },
+    "limitations": "Platforms are grouped by name within 600 m, so a station whose platforms carry different names shows twice. No departures: the TTC publishes no subway predictions in GTFS-realtime.",
+    "adapter": "cities/toronto/adapters/transit/ttc-stations.ts",
+    "activation": "node cities/toronto/tools/make-stations.mjs /tmp/ttc"
+  }
+]

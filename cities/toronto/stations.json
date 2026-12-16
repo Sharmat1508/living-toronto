@@ -1,0 +1,1150 @@
+{
+ "generated": "2026-12-16",
+ "source": "TTC Routes and Schedules (City of Toronto Open Data)",
+ "lines": {
+  "1": {
+   "id": "1",
+   "short": "1",
+   "name": "Line 1 Yonge-University",
+   "color": "#D5C82B",
+   "type": "subway"
+  },
+  "2": {
+   "id": "2",
+   "short": "2",
+   "name": "Line 2 Bloor–Danforth",
+   "color": "#008000",
+   "type": "subway"
+  },
+  "4": {
+   "id": "4",
+   "short": "4",
+   "name": "Line 4 Sheppard",
+   "color": "#B300B3",
+   "type": "subway"
+  },
+  "5": {
+   "id": "5",
+   "short": "5",
+   "name": "Line 5 Eglinton",
+   "color": "#FF8000",
+   "type": "lightrail"
+  },
+  "6": {
+   "id": "6",
+   "short": "6",
+   "name": "Line 6 Finch West",
+   "color": "#808080",
+   "type": "lightrail"
+  }
+ },
+ "stations": [
+  {
+   "id": "13863",
+   "name": "Bloor Station",
+   "lat": 43.670547,
+   "lon": -79.385654,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13831",
+   "name": "Cedarvale Station",
+   "lat": 43.699478,
+   "lon": -79.436249,
+   "lines": [
+    "1",
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13807",
+   "name": "College Station",
+   "lat": 43.660799,
+   "lon": -79.382888,
+   "lines": [
+    "1"
+   ],
+   "accessible": false
+  },
+  {
+   "id": "13797",
+   "name": "Davisville Station",
+   "lat": 43.697648,
+   "lon": -79.39709,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "15664",
+   "name": "Downsview Park Station",
+   "lat": 43.753311,
+   "lon": -79.478693,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13827",
+   "name": "Dupont Station",
+   "lat": 43.674349,
+   "lon": -79.40689,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13795",
+   "name": "Eglinton Station",
+   "lat": 43.706016,
+   "lon": -79.398808,
+   "lines": [
+    "1",
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "14111",
+   "name": "Finch Station",
+   "lat": 43.780497,
+   "lon": -79.415492,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "15658",
+   "name": "Finch West Station",
+   "lat": 43.764049,
+   "lon": -79.490932,
+   "lines": [
+    "1",
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13833",
+   "name": "Glencairn Station",
+   "lat": 43.708598,
+   "lon": -79.440541,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "15660",
+   "name": "Highway 407 Station",
+   "lat": 43.783359,
+   "lon": -79.523454,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13813",
+   "name": "King Station",
+   "lat": 43.649049,
+   "lon": -79.377888,
+   "lines": [
+    "1"
+   ],
+   "accessible": false
+  },
+  {
+   "id": "13793",
+   "name": "Lawrence Station",
+   "lat": 43.725948,
+   "lon": -79.40239,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13835",
+   "name": "Lawrence West Station",
+   "lat": 43.715266,
+   "lon": -79.443915,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13825",
+   "name": "Museum Station",
+   "lat": 43.666599,
+   "lon": -79.393189,
+   "lines": [
+    "1"
+   ],
+   "accessible": false
+  },
+  {
+   "id": "13789",
+   "name": "North York Centre Station",
+   "lat": 43.767947,
+   "lon": -79.412542,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13819",
+   "name": "Osgoode Station",
+   "lat": 43.651099,
+   "lon": -79.386688,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "15656",
+   "name": "Pioneer Village Station",
+   "lat": 43.776746,
+   "lon": -79.509353,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13811",
+   "name": "Queen Station",
+   "lat": 43.652749,
+   "lon": -79.379388,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13823",
+   "name": "Queen's Park Station",
+   "lat": 43.659899,
+   "lon": -79.390489,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13803",
+   "name": "Rosedale Station",
+   "lat": 43.676649,
+   "lon": -79.388339,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "14110",
+   "name": "Sheppard West Station",
+   "lat": 43.749675,
+   "lon": -79.462387,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13859",
+   "name": "Sheppard-Yonge Station",
+   "lat": 43.761285,
+   "lon": -79.410517,
+   "lines": [
+    "1",
+    "4"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13851",
+   "name": "Spadina Station",
+   "lat": 43.668374,
+   "lon": -79.404889,
+   "lines": [
+    "1",
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13817",
+   "name": "St Andrew Station",
+   "lat": 43.647649,
+   "lon": -79.384788,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13799",
+   "name": "St Clair Station",
+   "lat": 43.688049,
+   "lon": -79.393289,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13829",
+   "name": "St Clair West Station",
+   "lat": 43.684548,
+   "lon": -79.41564,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13855",
+   "name": "St George Station",
+   "lat": 43.668399,
+   "lon": -79.398814,
+   "lines": [
+    "1",
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13821",
+   "name": "St Patrick Station",
+   "lat": 43.654649,
+   "lon": -79.388188,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13801",
+   "name": "Summerhill Station",
+   "lat": 43.682699,
+   "lon": -79.390989,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13809",
+   "name": "TMU Station",
+   "lat": 43.656549,
+   "lon": -79.380988,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13815",
+   "name": "Union Station",
+   "lat": 43.645699,
+   "lon": -79.380588,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "15662",
+   "name": "Vaughan Metropolitan Centre Station",
+   "lat": 43.794021,
+   "lon": -79.527906,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13805",
+   "name": "Wellesley Station",
+   "lat": 43.665549,
+   "lon": -79.383638,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13839",
+   "name": "Wilson Station",
+   "lat": 43.734448,
+   "lon": -79.450042,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13791",
+   "name": "York Mills Station",
+   "lat": 43.743848,
+   "lon": -79.406091,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "15666",
+   "name": "York University",
+   "lat": 43.774097,
+   "lon": -79.499888,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13837",
+   "name": "Yorkdale Station",
+   "lat": 43.724598,
+   "lon": -79.447492,
+   "lines": [
+    "1"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13759",
+   "name": "Bathurst Station",
+   "lat": 43.665799,
+   "lon": -79.41144,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13757",
+   "name": "Bay Station",
+   "lat": 43.669999,
+   "lon": -79.390939,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13749",
+   "name": "Broadview Station",
+   "lat": 43.676699,
+   "lon": -79.358838,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13751",
+   "name": "Castle Frank Station",
+   "lat": 43.673799,
+   "lon": -79.368938,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13747",
+   "name": "Chester Station",
+   "lat": 43.678296,
+   "lon": -79.352519,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13761",
+   "name": "Christie Station",
+   "lat": 43.664299,
+   "lon": -79.41814,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13739",
+   "name": "Coxwell Station",
+   "lat": 43.684399,
+   "lon": -79.322836,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13743",
+   "name": "Donlands Station",
+   "lat": 43.681049,
+   "lon": -79.338337,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13765",
+   "name": "Dufferin Station",
+   "lat": 43.660699,
+   "lon": -79.43479,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13769",
+   "name": "Dundas West Station",
+   "lat": 43.657299,
+   "lon": -79.451941,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13741",
+   "name": "Greenwood Station",
+   "lat": 43.682699,
+   "lon": -79.330837,
+   "lines": [
+    "2"
+   ],
+   "accessible": false
+  },
+  {
+   "id": "13773",
+   "name": "High Park Station",
+   "lat": 43.653699,
+   "lon": -79.467841,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13783",
+   "name": "Islington Station",
+   "lat": 43.645398,
+   "lon": -79.524144,
+   "lines": [
+    "2"
+   ],
+   "accessible": false
+  },
+  {
+   "id": "13777",
+   "name": "Jane Station",
+   "lat": 43.649949,
+   "lon": -79.483742,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13771",
+   "name": "Keele Station",
+   "lat": 43.655499,
+   "lon": -79.459541,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13865",
+   "name": "Kennedy Station",
+   "lat": 43.732554,
+   "lon": -79.264366,
+   "lines": [
+    "2",
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13785",
+   "name": "Kipling Station",
+   "lat": 43.63752,
+   "lon": -79.535793,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13767",
+   "name": "Lansdowne Station",
+   "lat": 43.65928,
+   "lon": -79.442467,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13735",
+   "name": "Main Street Station",
+   "lat": 43.689099,
+   "lon": -79.301536,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13779",
+   "name": "Old Mill Station",
+   "lat": 43.649748,
+   "lon": -79.494142,
+   "lines": [
+    "2"
+   ],
+   "accessible": false
+  },
+  {
+   "id": "13763",
+   "name": "Ossington Station",
+   "lat": 43.662199,
+   "lon": -79.42699,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13745",
+   "name": "Pape Station",
+   "lat": 43.679799,
+   "lon": -79.344937,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13781",
+   "name": "Royal York Station",
+   "lat": 43.648448,
+   "lon": -79.509593,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13775",
+   "name": "Runnymede Station",
+   "lat": 43.651899,
+   "lon": -79.475842,
+   "lines": [
+    "2"
+   ],
+   "accessible": false
+  },
+  {
+   "id": "13753",
+   "name": "Sherbourne Station",
+   "lat": 43.672139,
+   "lon": -79.376167,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13733",
+   "name": "Victoria Park Station",
+   "lat": 43.694899,
+   "lon": -79.288685,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13731",
+   "name": "Warden Station",
+   "lat": 43.711549,
+   "lon": -79.278935,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13737",
+   "name": "Woodbine Station",
+   "lat": 43.686499,
+   "lon": -79.313136,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13755",
+   "name": "Yonge Station",
+   "lat": 43.671023,
+   "lon": -79.386372,
+   "lines": [
+    "2"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13843",
+   "name": "Bayview Station",
+   "lat": 43.766911,
+   "lon": -79.386717,
+   "lines": [
+    "4"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13845",
+   "name": "Bessarion Station",
+   "lat": 43.769249,
+   "lon": -79.376328,
+   "lines": [
+    "4"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "14109",
+   "name": "Don Mills Station",
+   "lat": 43.775397,
+   "lon": -79.346386,
+   "lines": [
+    "4"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "13847",
+   "name": "Leslie Station",
+   "lat": 43.771298,
+   "lon": -79.36589,
+   "lines": [
+    "4"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16218",
+   "name": "Aga Khan Park & Museum Station",
+   "lat": 43.722419,
+   "lon": -79.332692,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16071",
+   "name": "Avenue Station",
+   "lat": 43.704813,
+   "lon": -79.408895,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16228",
+   "name": "Birchmount Station",
+   "lat": 43.730181,
+   "lon": -79.277054,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16083",
+   "name": "Caledonia Station",
+   "lat": 43.692348,
+   "lon": -79.465389,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16210",
+   "name": "Chaplin Station",
+   "lat": 43.702961,
+   "lon": -79.417404,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16077",
+   "name": "Don Valley Station",
+   "lat": 43.720012,
+   "lon": -79.339178,
+   "lines": [
+    "5"
+   ],
+   "accessible": false
+  },
+  {
+   "id": "16204",
+   "name": "Fairbank Station",
+   "lat": 43.695767,
+   "lon": -79.449443,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16208",
+   "name": "Forest Hill Station",
+   "lat": 43.701199,
+   "lon": -79.425302,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16085",
+   "name": "Golden Mile Station",
+   "lat": 43.727866,
+   "lon": -79.287626,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16226",
+   "name": "Hakimi Lebovic Station",
+   "lat": 43.726997,
+   "lon": -79.291555,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16230",
+   "name": "Ionview Station",
+   "lat": 43.731312,
+   "lon": -79.272093,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16202",
+   "name": "Keelesdale Station",
+   "lat": 43.690513,
+   "lon": -79.474676,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16075",
+   "name": "Laird Station",
+   "lat": 43.713269,
+   "lon": -79.365031,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16214",
+   "name": "Leaside Station",
+   "lat": 43.710876,
+   "lon": -79.376689,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16067",
+   "name": "Mount Dennis Station",
+   "lat": 43.688025,
+   "lon": -79.485789,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16212",
+   "name": "Mount Pleasant Station",
+   "lat": 43.708585,
+   "lon": -79.390435,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16222",
+   "name": "O'Connor Station",
+   "lat": 43.724826,
+   "lon": -79.301785,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16206",
+   "name": "Oakwood Station",
+   "lat": 43.697485,
+   "lon": -79.442958,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16224",
+   "name": "Pharmacy Station",
+   "lat": 43.725841,
+   "lon": -79.296742,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16080",
+   "name": "Sloane Station",
+   "lat": 43.726003,
+   "lon": -79.313108,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16216",
+   "name": "Sunnybrook Park Station",
+   "lat": 43.717309,
+   "lon": -79.349134,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16220",
+   "name": "Wynford Station",
+   "lat": 43.724083,
+   "lon": -79.32666,
+   "lines": [
+    "5"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16295",
+   "name": "Albion Station",
+   "lat": 43.741171,
+   "lon": -79.589183,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16317",
+   "name": "Driftwood Station",
+   "lat": 43.758068,
+   "lon": -79.513354,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16305",
+   "name": "Duncanwoods Station",
+   "lat": 43.748827,
+   "lon": -79.557553,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16309",
+   "name": "Emery Station",
+   "lat": 43.752081,
+   "lon": -79.542392,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16289",
+   "name": "Humber College Station",
+   "lat": 43.729898,
+   "lon": -79.60153,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16315",
+   "name": "Jane and Finch Station",
+   "lat": 43.757248,
+   "lon": -79.517713,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16293",
+   "name": "Martin Grove Station",
+   "lat": 43.736739,
+   "lon": -79.591918,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16307",
+   "name": "Milvan Rumike Station",
+   "lat": 43.749971,
+   "lon": -79.552309,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16299",
+   "name": "Mount Olive Station",
+   "lat": 43.743302,
+   "lon": -79.581782,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16313",
+   "name": "Norfinch Oakdale Station",
+   "lat": 43.755943,
+   "lon": -79.524252,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16303",
+   "name": "Pearldale Station",
+   "lat": 43.747743,
+   "lon": -79.562497,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16301",
+   "name": "Rowntree Mills Station",
+   "lat": 43.746311,
+   "lon": -79.568579,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16321",
+   "name": "Sentinel Station",
+   "lat": 43.761081,
+   "lon": -79.500039,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16311",
+   "name": "Signet Arrow Station",
+   "lat": 43.753293,
+   "lon": -79.536226,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16297",
+   "name": "Stevenson Station",
+   "lat": 43.743219,
+   "lon": -79.586949,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16319",
+   "name": "Tobermory Station",
+   "lat": 43.759332,
+   "lon": -79.507918,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  },
+  {
+   "id": "16291",
+   "name": "Westmore Station",
+   "lat": 43.73475,
+   "lon": -79.600709,
+   "lines": [
+    "6"
+   ],
+   "accessible": true
+  }
+ ]
+}
